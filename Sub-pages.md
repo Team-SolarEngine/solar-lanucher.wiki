@@ -34,3 +34,10 @@ See that clip icon? Use it! You can select your working directory on where your 
 
 <img alt="image" src="https://github.com/user-attachments/assets/567ed02a-b5ec-444c-91e6-7e5952be0455" />
 
+# Transferring mods
+You can easily transfer mods/addons/contents by going to their section, and clicking the transfer button! From there, you can transfer to another instance with whichever one you have!
+
+> [!NOTE]
+> This will only transfer to the folder `mods/`. If you wanted to transfer to `content/` or `addons/`, then you'd have to do that manually.
+
+<img width="756" height="785" alt="image" src="https://github.com/user-attachments/assets/ff4291d2-ccd8-4e1b-bb37-9d994109b3f3" />

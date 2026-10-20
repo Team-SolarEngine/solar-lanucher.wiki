@@ -11,12 +11,12 @@ Navigating through Solar Launcher is easy. Here's the main elements you're mainl
 - **The main content**
     - This is where you get other content. Such as the banner, description, the README.md, and Changelogs.md
 
-<img width="1339" height="895" alt="image" src="https://github.com/user-attachments/assets/a74c0f75-3732-4a93-ace1-b0c91ae54c6b" />
+<img alt="image" src="https://github.com/user-attachments/assets/a74c0f75-3732-4a93-ace1-b0c91ae54c6b" />
 
 # New instance!
 Great! You just imported a instance into Solar Launcher. What's next? Well, you can click on the instance on the left to open up a new menu!
 
-<img width="1303" height="879" alt="image" src="https://github.com/user-attachments/assets/4d3cd5e7-92c5-4bbb-a5ec-2f757bbd053a" />
+<img alt="image" src="https://github.com/user-attachments/assets/4d3cd5e7-92c5-4bbb-a5ec-2f757bbd053a" />
 
 ## What you can do here:
 You can:

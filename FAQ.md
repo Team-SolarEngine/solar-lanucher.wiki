@@ -14,3 +14,6 @@ Please do! We like seeing people making our product better. But please, if you d
 
 ## Where do I go when I find a bug?
 Go through [GitHub Repository Issues](https://github.com/Team-SolarEngine/solar-lanucher/issues), or [Talk in the Discord Server](https://discord.com/channels/1354112944442704013/1354134345186545716).
+
+## Why are downloads so slow?
+We don't have parallel downloading. We wanted to add one, but it would've been too hard to implement one.

@@ -19,7 +19,8 @@ Now this is the confusing part to most people. But, I'll explain Execute Command
 
 ## Execute Command confusion.
 See that example? You can follow that by doing `.\Funkin.exe` or `./Funkin.exe`. Can't find your executable file? Find it through the explorer on the bottom! This is helpful to find your executable.
-![alt text](image.png)
+
+<img width="1015" height="755" alt="image" src="https://github.com/user-attachments/assets/588ea47f-9215-4604-902a-2fe0affcb791" />
 
 ## Optional fields
 The ones that doesn't have a red asterisk, then those are the ones that isn't required. You can skip those and go on with your day.

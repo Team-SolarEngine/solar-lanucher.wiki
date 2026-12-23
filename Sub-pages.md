@@ -1,17 +1,11 @@
 # Settings
 This is where you change your settings! There are many options, but the most recommended setting to change are:
-- GitHub Token
-    - This prevents GitHub from blocking you to fetch any engines.
-- Compact Mode
-    - This gives you more spaces for the sidebar!
-- Additional Engine Repositories
-    - You can additionally add more engines for downloading them in adding a instance!
-- Favourite Path
-    - Whenever you have a favourite path to use, you can use that favourite path everywhere!
-- Localization
-    - If you're allergic to English, you can switch to a different language! Don't have your language? Contribute!
-- Download 7z
-    - This adds support for all file extension!
+- **GitHub Token**: This prevents GitHub from blocking you to fetch any engines.
+- **Compact Mode**: This gives you more spaces for the sidebar!
+- **Additional Engine Repositories**: You can additionally add more engines for downloading them in adding a instance!
+- **Favourite Path**: Whenever you have a favourite path to use, you can use that favourite path everywhere!
+- **Localization**: If you're allergic to English, you can switch to a different language! Don't have your language? Contribute!
+- **Download 7z**: This adds support for all file extension!
 
 <img alt="image" src="https://github.com/user-attachments/assets/bbf2c007-efcb-4a63-92bf-bb4e4f00741a" />
 
@@ -25,6 +19,7 @@ Now this is the confusing part to most people. But, I'll explain Execute Command
 
 ## Execute Command confusion.
 See that example? You can follow that by doing `.\Funkin.exe` or `./Funkin.exe`. Can't find your executable file? Find it through the explorer on the bottom! This is helpful to find your executable.
+![alt text](image.png)
 
 ## Optional fields
 The ones that doesn't have a red asterisk, then those are the ones that isn't required. You can skip those and go on with your day.
